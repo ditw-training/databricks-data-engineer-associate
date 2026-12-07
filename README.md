@@ -102,6 +102,8 @@ Lab locations: `notebooks/day1/lab/`, `notebooks/day2/lab/`, `notebooks/day3/lab
 
 ## Participant Documents (PDF)
 
+Course deck (slides as PDF): `docs/ENG/EN-Databricks-Data-Engineering.pdf` (English) and `docs/PL/PL-Databricks-Data-Engineering.pdf` (Polish).
+
 Built for both languages into `docs/ENG/` and `docs/PL/` (same file names):
 
 | PDF | Content |
